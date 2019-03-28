@@ -1,5 +1,5 @@
 * 1부 네트워킹 기초
-  * 1장 레이턴시와 대역폭 이해의 첫걸음
+  * [1장 레이턴시와 대역폭 이해의 첫걸음](https://github.com/alias0jm/NetworkStudy/wiki/1%EC%9E%A5-%EB%A0%88%EC%9D%B4%ED%84%B4%EC%8B%9C%EC%99%80-%EB%8C%80%EC%97%AD%ED%8F%AD-%EC%9D%B4%ED%95%B4%EC%9D%98-%EC%B2%AB%EA%B1%B8%EC%9D%8C)
   * 2장 TCP의 구성요소
   * 3장 UDP의 구성요소
   * 4장 전송 계층 보안
